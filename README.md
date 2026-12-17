@@ -1,7 +1,7 @@
 # OT Modbus TCP Deep Packet Inspection (DPI) Firewall
 
 A hardware-in-the-loop **Transparent Proxy & Deep Packet Inspection (DPI) Firewall** prototype built on the **ESP32** to protect Industrial Control Systems (ICS/SCADA) operating over **Modbus TCP (Port 502)**.
-
+![Architecture Diagram](modbus_dpi_firewall_explained.jpeg)
 ---
 
 ## 📌 Overview
